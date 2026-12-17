@@ -1,25 +1,3 @@
-- repo: nix_stable_26_11
-  srcname: ad
-  visiblename: ad
-  version: 0.4.0
-  origversion: null
-  status: newest
-  summary: Adaptable text editor
-  maintainers:
-    - me@aleksana.moe
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: ad
-  visiblename: ad
-  version: 0.4.0
-  origversion: null
-  status: newest
-  summary: Adaptable text editor
-  maintainers:
-    - me@aleksana.moe
-  licenses:
-    - MIT
 - repo: aur
   srcname: ad
   binname: ad
@@ -37,7 +15,7 @@
   binname: ad
   visiblename: editors/ad
   version: 0.4.0
-  origversion: 0.4.0_7
+  origversion: 0.4.0_8
   status: newest
   summary: Adaptable text editor
   maintainers:
@@ -97,6 +75,28 @@
   version: 0.3.1
   origversion: null
   status: outdated
+  summary: Adaptable text editor
+  maintainers:
+    - me@aleksana.moe
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: ad
+  visiblename: ad
+  version: 0.4.0
+  origversion: null
+  status: newest
+  summary: Adaptable text editor
+  maintainers:
+    - me@aleksana.moe
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: ad
+  visiblename: ad
+  version: 0.4.0
+  origversion: null
+  status: newest
   summary: Adaptable text editor
   maintainers:
     - me@aleksana.moe
