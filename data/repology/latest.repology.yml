@@ -102,3 +102,15 @@
     - me@aleksana.moe
   licenses:
     - MIT
+- repo: vaur
+  srcname: ad
+  binname: ad
+  visiblename: ad
+  version: 0.4.0
+  origversion: 0.4.0-1
+  status: newest
+  summary: An adaptable text editor
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
